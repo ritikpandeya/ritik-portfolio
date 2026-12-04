@@ -1,0 +1,28 @@
+/* Design tokens — change colours, fonts and spacing here. */
+:root {
+  color-scheme: dark;
+  --bg: #111312;
+  --bg-soft: #181c19;
+  --surface: #1d231f;
+  --surface-hover: #222a25;
+  --text: #f2f0e9;
+  --text-muted: #a7ada6;
+  --border: #303832;
+  --border-strong: #46514a;
+  --accent: #8bae91;
+  --accent-hover: #a4c5a8;
+  --accent-ink: #111312;
+  --accent-soft: rgba(139, 174, 145, 0.12);
+
+  --font-sans: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+
+  --space-1: 0.5rem; --space-2: 1rem; --space-3: 1.5rem; --space-4: 2.5rem;
+  --space-5: 3.5rem; --space-6: clamp(4rem, 8vw, 7rem);
+  --container: 72rem;
+  --pad-x: clamp(1.25rem, 5vw, 3rem);
+
+  --radius: 6px;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 24px 48px -28px rgba(0, 0, 0, 0.7);
+  --ease: 220ms ease;
+}
